@@ -1,0 +1,51 @@
+﻿<Window x:Class="AiDesktopPet.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AiDesktopPet.App"
+        mc:Ignorable="d"
+        Title="AI Desktop Pet Assistant"
+        Height="640"
+        Width="960"
+        WindowStartupLocation="CenterScreen">
+    <Grid Background="#FFF6F1E8">
+        <Border
+            Width="520"
+            Padding="32"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            Background="White"
+            BorderBrush="#FFE3D8C3"
+            BorderThickness="1"
+            CornerRadius="20">
+            <StackPanel>
+                <TextBlock
+                    FontSize="28"
+                    FontWeight="Bold"
+                    Foreground="#FF2E2A24"
+                    Text="AI Desktop Pet Assistant" />
+                <TextBlock
+                    Margin="0,12,0,0"
+                    FontSize="16"
+                    Foreground="#FF5B554D"
+                    TextWrapping="Wrap"
+                    Text="Phase 1 focuses on a clean desktop shell, a unified AI provider layer, and a reliable chat flow." />
+                <TextBlock
+                    Margin="0,24,0,0"
+                    FontSize="14"
+                    Foreground="#FF7A7268"
+                    Text="Next, we will replace this placeholder window with the first desktop pet layout." />
+                <Button
+                    Width="180"
+                    Height="42"
+                    Margin="0,28,0,0"
+                    HorizontalAlignment="Left"
+                    Background="#FF2F6FED"
+                    BorderBrush="#FF2F6FED"
+                    Content="Start Building"
+                    Foreground="White" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

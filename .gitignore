@@ -5,3 +5,7 @@
 *.log
 .vscode/
 .idea/
+.vs/
+bin/
+obj/
+*.user
